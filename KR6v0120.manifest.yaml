@@ -1,0 +1,111 @@
+canonical_identifier: bkk:krp/KR6v0120/v1
+canonical_location: https://kanripo.org/bkk/KR6v0120/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說佛名經（二十卷本——卷第五～卷第七）
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW11/ZW11n0093.xml
+    old_id: ZW11n0093
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0120_000.yaml, hash: 'sha256:0b95daefaf4d0ea336262b62b19fe70724eaf03227265603c797e7ca4c567b3f'}
+  - {seq: 1, filename: KR6v0120_001.yaml, hash: 'sha256:d51529868eb09f498ac2f4e0cb60cf1089ca14f16bea3ca83681d26cd3757ee1'}
+  - {seq: 2, filename: KR6v0120_002.yaml, hash: 'sha256:5156347a142432f0b7cebb040c7ef07ccaa60ed7d00dff49d15dbb0e66cd73a3'}
+  - {seq: 3, filename: KR6v0120_003.yaml, hash: 'sha256:33ec5114d43d73029e790bfc05de261ddf8ba87885bf76b4d614060f7d95755d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0120_000.markers.yaml, hash: 'sha256:398c8ef213db44090d2384d7b2a2a6c4e64b137b438a858742e18c28d6805563'}
+  - {seq: 1, role: markers, filename: assets/KR6v0120_001.markers.yaml, hash: 'sha256:94a5f875a2107b8758b1a846d3fe0849628d3113d01d455c2c43cf0ef224a80f'}
+  - {seq: 2, role: markers, filename: assets/KR6v0120_002.markers.yaml, hash: 'sha256:865e8d2100e868173ea0443d5a508cae74a9c14990397aa05464e5da5e866fb7'}
+  - {seq: 3, role: markers, filename: assets/KR6v0120_003.markers.yaml, hash: 'sha256:471d60adb9ed0ba39a6b6a5fa63d2fc0fadbf1c9088977a40098a3e73bf1e8fc'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0120_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0120_ZW_000-mulu-2
+    span:
+    - front
+    - 181
+    - 181
+  label: 錄文
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0120_ZW_000-mulu-3
+    span:
+    - front
+    - 181
+    - 181
+  label: 卷第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0120_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 5744
+  label: 佛說佛名經卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0120_ZW_001-mulu-1
+    span:
+    - body
+    - 5742
+    - 5742
+  label: 卷第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0120_ZW_002-juan-start
+    span:
+    - body
+    - 0
+    - 6058
+  label: 佛說佛名經卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0120_ZW_002-mulu-1
+    span:
+    - body
+    - 6056
+    - 6056
+  label: 卷第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0120_ZW_003-juan-start
+    span:
+    - body
+    - 0
+    - 5319
+  label: 佛說佛名經卷第七
+  type: juan
+  level: 1
+hash: sha256:a813f739e42d6e7b996bf8339c3034a79eb13a5cc5cb289f1e782fa4b8c0da84
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: ZW
