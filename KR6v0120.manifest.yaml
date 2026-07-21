@@ -13,12 +13,12 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0120_000.yaml, hash: 'sha256:277cfb0138d9cf3ffbd8d64a8e944be5c06cbebde596edbbe20864140bb5c139'}
+  - {seq: 0, filename: KR6v0120_000.yaml, hash: 'sha256:29f8df412a2af16ff2536e5b9423a86064cf8b37afc0cd2e23f7b11c07fd2c73'}
   - {seq: 1, filename: KR6v0120_001.yaml, hash: 'sha256:cfcab26614b4024e3a216a7d236a6c56eb8ee508f2f971da81ebbd9081889814'}
   - {seq: 2, filename: KR6v0120_002.yaml, hash: 'sha256:3cf7ec178470dd308cb5525de55654c3fa0d2a618d25a18a3d15a0ac3378108f'}
   - {seq: 3, filename: KR6v0120_003.yaml, hash: 'sha256:84fb1ea68c482106aa2a8e5cb6115636db5a458b79dee48c84fabf0095b3dd5c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0120_000.markers.yaml, hash: 'sha256:05e180b7e41723d80b4f3b249c011be049eca32443fb38536aca58fae5b0cd6e'}
+  - {seq: 0, role: markers, filename: assets/KR6v0120_000.markers.yaml, hash: 'sha256:a8c9a69bc8d97435caa353674f26e6161230b8ddf43f70ae8b68db4bec455f18'}
   - {seq: 1, role: markers, filename: assets/KR6v0120_001.markers.yaml, hash: 'sha256:8977d66d9ce8232154e8a2112cb635a15c7a2edce86bdda10fd960f1ab6f5cce'}
   - {seq: 2, role: markers, filename: assets/KR6v0120_002.markers.yaml, hash: 'sha256:d765b9902b655c823f24f2956e436d3a901835abe9d81fe5121754403d74d3a3'}
   - {seq: 3, role: markers, filename: assets/KR6v0120_003.markers.yaml, hash: 'sha256:b9f5e0e111ac41494bb95d0f4281bd8fa8267ff268929b60499b8ee353a115a6'}
@@ -27,7 +27,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0120_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0120_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 181
     - 181
   label: 錄文
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0120_ZW_000-mulu-3
     span:
-    - front
+    - body
     - 181
     - 181
   label: 卷第五
@@ -103,7 +103,7 @@ table_of_contents:
   label: 佛說佛名經卷第七
   type: juan
   level: 1
-hash: sha256:09cefe8b0119c8ce421fa7be0e0874184c5cd4ef8f16f8d6615b9607ebd8ef97
+hash: sha256:259a12b85ab56d80ed41620f1e34ebdca22be4d95b74542bd897b33c110db6ed
 editions:
 - short: ZW
 mappings:

@@ -1,15 +1,12 @@
 canonical_identifier: bkk:krp/KR6v0120/zw/v1/juan/0
 seq: 0
-front:
+body:
   text: 佛說佛名經二十卷本整理者張麗張磊題解佛說佛名經中國人編撰佛教經典二十卷作者不詳本文獻未為我國歷代經錄所著錄也未為歷代大藏經所收藏外佛教文獻第十輯已經發表卷第一至卷第四的整理本本輯發表卷第五至卷第七的整理本今將本文獻底校本情況介紹如下佛說佛名經卷第五底本北敦校本甲本北敦佛說佛名經卷第六底本斯號校本甲本斯號佛說佛名經卷第七底本北敦號校本甲本北敦號乙本北敦號丙本斯號錄文
   hash: sha256:ffd223816a0c829e15ea56065f17bc05725a493b7fb087321127a0fc8b6bfa7d
   markers:
   - {type: 其他, offset: 0, content: 題解, id: KR6v0120_ZW_000-mulu-1, level: '1'}
   - {type: 其他, offset: 181, content: 錄文, id: KR6v0120_ZW_000-mulu-2, level: '1'}
   - {type: 其他, offset: 181, content: 卷第五, id: KR6v0120_ZW_000-mulu-3, level: '2'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 佛說佛名經（二十卷本——卷第五～卷第七）
   edition:
@@ -18,4 +15,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/ZW/ZW11/ZW11n0093.xml
     old_id: ZW11n0093
-hash: sha256:224e4d839d1497d8fd9790ce94b44a48f8245aa40a9192927519c44444d337a8
+hash: sha256:15d482d26dff83d04cc8f9520994081fedc1b6be3d2d6090e414a51d22f5bf8f
